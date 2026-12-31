@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 Coincidir contigo fue increíble. Tal vez nuestra historia no duró mucho, pero fue una historia muy bonita que me va a gustar recordar siempre. Te extraño de verdad; hasta el teclado todavía se acuerda de todas las cosas que te decía con tanto amor.
 
-También quiero pedirte perdón por las veces en que no me atreví a saludarte o acercarme a hablar contigo, aunque me habías dado esa oportunidad; los nervios y el miedo a incomodarte o a que me rechazaras me ganaban. Y siento mucho aquella vez en la que actué por impulso y te hice enojar; ese día me sentí muy arrepentido porque lo último que quería era hacerte pasar un mal rato.`,
+También quiero pedirte perdón por las veces en que no me atreví a saludarte o acercarme a hablar contigo, aunque me habías dado esa oportunidad; los nervios y el miedo a incomodarte o a que me rechazaras me ganaban. Y siento mucho aquella vez en la que actué por impulso y te hice enojar; ese día me sentí muy arrepentido porque no quería hacerte pasar un mal rato.`,
             imagenIzq: "manolo.png",
             imagenDer: "maria.png"
         },
@@ -110,7 +110,7 @@ Tu nombre siempre me recordará a la persona que fuiste, la que eres y la que ll
         crearEfectoAmbiental(datos.efecto);
 
         if (indice === escenas.length - 1) {
-            firmaCarta.textContent = "Con cariño, siempre.";
+            firmaCarta.textContent = "Con cariño, siempre Cristales.";
             firmaCarta.classList.remove('oculto');
             btnSiguiente.textContent = "Volver a leer 🔄";
         } else {
