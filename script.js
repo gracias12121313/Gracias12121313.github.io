@@ -4,6 +4,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const contenedorCarta = document.getElementById('contenedor-carta');
     const tituloEscena = document.getElementById('titulo-escena');
     const textoCarta = document.getElementById('texto-carta');
+    const firmaCarta = document.getElementById('firma-carta');
     const btnSiguiente = document.getElementById('btn-siguiente');
     const musica = document.getElementById('musica-fondo');
     const btnAudio = document.getElementById('btn-audio');
@@ -108,9 +109,14 @@ Tu nombre siempre me recordará a la persona que fuiste, la que eres y la que ll
 
         crearEfectoAmbiental(datos.efecto);
 
-        btnSiguiente.textContent = (indice === escenas.length - 1)
-            ? "Volver a leer 🔄"
-            : "Siguiente ✨";
+        if (indice === escenas.length - 1) {
+            firmaCarta.textContent = "Con cariño, siempre.";
+            firmaCarta.classList.remove('oculto');
+            btnSiguiente.textContent = "Volver a leer 🔄";
+        } else {
+            firmaCarta.classList.add('oculto');
+            btnSiguiente.textContent = "Siguiente ✨";
+        }
     }
 
     sobreWrapper.addEventListener('click', () => {
@@ -147,6 +153,7 @@ Tu nombre siempre me recordará a la persona que fuiste, la que eres y la que ll
         }
     });
 });
+
 
 
   

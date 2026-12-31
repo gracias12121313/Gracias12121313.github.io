@@ -11,7 +11,7 @@
     <!-- Contenedor de pétalos, nieve y mariposas -->
     <div id="efecto-fondo" aria-hidden="true"></div>
 
-    <!-- Audio de guitarra -->
+    <!-- Audio de fondo (asegúrate de subir tu archivo como guitarra.mp3) -->
     <audio id="musica-fondo" loop>
         <source src="guitarra.mp3" type="audio/mpeg">
     </audio>
@@ -19,7 +19,7 @@
     <!-- Botón para pausar/reanudar la música -->
     <button id="btn-audio" class="oculto" title="Música">🎵</button>
 
-    <!-- Personajes en las esquinas (totalmente limpios, sin etiquetas) -->
+    <!-- Personajes en las esquinas -->
     <div class="personaje esquina-izq">
         <img id="img-izq" src="" alt="" class="oculto">
     </div>
@@ -42,6 +42,7 @@
     <div id="contenedor-carta" class="carta oculto">
         <h2 id="titulo-escena"></h2>
         <p id="texto-carta"></p>
+        <div id="firma-carta" class="firma oculto"></div>
         <div class="controles">
             <button id="btn-siguiente">Siguiente ✨</button>
         </div>
@@ -50,5 +51,6 @@
     <script src="script.js"></script>
 </body>
 </html>
+
 
 
