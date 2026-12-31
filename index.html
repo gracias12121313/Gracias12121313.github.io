@@ -11,7 +11,7 @@
     <!-- Contenedor de pétalos, nieve y mariposas -->
     <div id="efecto-fondo" aria-hidden="true"></div>
 
-    <!-- Audio de fondo (asegúrate de subir tu archivo como guitarra.mp3) -->
+    <!-- Audio de fondo -->
     <audio id="musica-fondo" loop>
         <source src="guitarra.mp3" type="audio/mpeg">
     </audio>
@@ -19,13 +19,15 @@
     <!-- Botón para pausar/reanudar la música -->
     <button id="btn-audio" class="oculto" title="Música">🎵</button>
 
-    <!-- Personajes en las esquinas -->
-    <div class="personaje esquina-izq">
-        <img id="img-izq" src="" alt="" class="oculto">
+    <!-- Personajes en las esquinas (con indicadores secretos de 3 toques) -->
+    <div id="wrap-izq" class="personaje esquina-izq oculto">
+        <div id="pistas-izq" class="pistas-toques"></div>
+        <img id="img-izq" src="" alt="">
     </div>
 
-    <div class="personaje esquina-der">
-        <img id="img-der" src="" alt="" class="oculto">
+    <div id="wrap-der" class="personaje esquina-der oculto">
+        <div id="pistas-der" class="pistas-toques"></div>
+        <img id="img-der" src="" alt="">
     </div>
 
     <!-- ESCENA 0: El Sobre Cerrado -->
@@ -48,9 +50,31 @@
         </div>
     </div>
 
+    <!-- GALERÍA SECRETA (Easter Egg) -->
+    <div id="contenedor-galeria" class="galeria-modal oculto">
+        <div class="galeria-contenido">
+            <h2 id="titulo-galeria">Recuerdos especiales ✨</h2>
+            <p class="subtitulo-galeria">Toca cualquier foto para verla de cerca</p>
+            <div id="grid-fotos" class="grid-fotos"></div>
+            <button id="btn-volver-carta">Volver a la carta 💌</button>
+        </div>
+    </div>
+
+    <!-- VISOR DE FOTO EN PANTALLA COMPLETA CON ZOOM -->
+    <div id="visor-foto" class="visor-modal oculto">
+        <div class="visor-controles">
+            <button id="btn-zoom" title="Acercar / Alejar">🔍 Zoom</button>
+            <button id="btn-cerrar-visor" title="Cerrar">✕</button>
+        </div>
+        <div class="visor-contenedor-img" id="visor-contenedor-img">
+            <img id="img-ampliada" src="" alt="Recuerdo ampliado">
+        </div>
+    </div>
+
     <script src="script.js"></script>
 </body>
 </html>
+
 
 
 
