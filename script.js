@@ -12,10 +12,8 @@ const efectoFondo = document.getElementById('efecto-fondo');
 // Elementos de las imágenes en las esquinas
 const imgIzq = document.getElementById('img-izq');
 const imgDer = document.getElementById('img-der');
-const placeholderIzq = document.getElementById('placeholder-izq');
-const placeholderDer = document.getElementById('placeholder-der');
 
-// Datos de cada escena con tus textos (usando comillas invertidas ` ` para permitir párrafos)
+// Datos de cada escena con tus textos
 const escenas = [
     {
         tema: "tema-libro-vida",
@@ -63,17 +61,17 @@ let escenaActual = 0;
 sobreWrapper.addEventListener('click', () => {
     sobre.classList.add('abierto');
     
-    musica.play().catch(() => {
-        console.log("Agrega tu archivo guitarra.mp3 para escuchar el audio.");
-    });
-    btnAudio.classList.remove('oculto');
+    if (musica) {
+        musica.play().catch(() => {});
+    }
+    if (btnAudio) {
+        btnAudio.classList.remove('oculto');
+    }
 
     setTimeout(() => {
         sobreWrapper.classList.add('oculto');
         contenedorCarta.classList.remove('oculto');
         
-        placeholderIzq.classList.add('oculto');
-        placeholderDer.classList.add('oculto');
         imgIzq.classList.remove('oculto');
         imgDer.classList.remove('oculto');
 
@@ -132,11 +130,7 @@ function cargarEscena(indice) {
     
     document.body.className = datos.tema;
     tituloEscena.textContent = datos.titulo;
-    
-    // innerText respeta todos los saltos de párrafo de tu carta
     textoCarta.innerText = datos.texto;
-    
-    // Regresa el desplazamiento de la carta arriba al cambiar de parte
     contenedorCarta.scrollTop = 0;
     
     imgIzq.src = datos.imagenIzq;
@@ -165,4 +159,6 @@ btnAudio.addEventListener('click', () => {
         btnAudio.textContent = "🔇";
     }
 });
+
+  
 
