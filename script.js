@@ -152,7 +152,16 @@ Tu nombre siempre me recordará a la persona que fuiste, la que eres y la que ll
             btnAudio.textContent = "🔇";
         }
     });
+
+    // Pausar automáticamente la música si sale del navegador o bloquea el teléfono
+    document.addEventListener('visibilitychange', () => {
+        if (document.hidden && musica && !musica.paused) {
+            musica.pause();
+            btnAudio.textContent = "🔇";
+        }
+    });
 });
+
 
 
 
