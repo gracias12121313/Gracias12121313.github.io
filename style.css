@@ -35,7 +35,7 @@ body.tema-cadaver-novia {
     background: linear-gradient(135deg, #1b263b, #415a77, #778da9);
 }
 
-/* --- CONTENEDOR DE EFECTOS OPTIMIZADO --- */
+/* --- EFECTOS DE FONDO --- */
 #efecto-fondo {
     position: fixed;
     inset: 0;
@@ -50,7 +50,6 @@ body.tema-cadaver-novia {
     user-select: none;
 }
 
-/* 1. Pétalos de Cempasúchil (El Libro de la Vida) */
 .petalo {
     top: -10%;
     border-radius: 15px 0 15px 0;
@@ -72,7 +71,6 @@ body.tema-cadaver-novia {
     }
 }
 
-/* 2. Copos de Nieve (El Extraño Mundo de Jack) */
 .copo {
     top: -10%;
     background: radial-gradient(circle, #ffffff 40%, rgba(255,255,255,0) 70%);
@@ -94,7 +92,6 @@ body.tema-cadaver-novia {
     }
 }
 
-/* 3. Mariposas Azules Luminosas (El Cadáver de la Novia) */
 .mariposa {
     bottom: -10%;
     font-size: 18px;
@@ -118,7 +115,7 @@ body.tema-cadaver-novia {
     }
 }
 
-/* --- ESTILOS DEL SOBRE --- */
+/* --- SOBRE --- */
 .sobre-wrapper {
     display: flex;
     flex-direction: column;
@@ -182,7 +179,7 @@ body.tema-cadaver-novia {
     text-align: center;
 }
 
-/* --- ESTILOS DE LA CARTA (Computadora) --- */
+/* --- CARTA (PC) --- */
 .carta {
     background: rgba(255, 253, 248, 0.94);
     width: 100%;
@@ -244,7 +241,7 @@ button:active {
     box-shadow: 0 4px 10px rgba(0,0,0,0.15);
 }
 
-/* --- PERSONAJES EN LAS ESQUINAS (Computadora) --- */
+/* --- PERSONAJES EN LAS ESQUINAS (PC) --- */
 .personaje {
     position: fixed;
     bottom: 20px;
@@ -255,7 +252,6 @@ button:active {
     align-items: flex-end;
     z-index: 3;
     pointer-events: none;
-    transition: opacity 0.8s ease;
 }
 
 .esquina-izq { left: 25px; }
@@ -267,21 +263,11 @@ button:active {
     object-fit: contain;
 }
 
-.personaje span {
-    background: rgba(255,255,255,0.85);
-    padding: 8px 12px;
-    border-radius: 8px;
-    font-size: 0.9rem;
-    color: #333;
-    text-align: center;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-}
-
 .oculto {
     display: none !important;
 }
 
-/* --- AJUSTES EXCLUSIVOS PARA TELÉFONOS --- */
+/* --- AJUSTES PARA TELÉFONOS --- */
 @media (max-width: 600px) {
     body {
         align-items: flex-start;
@@ -307,7 +293,6 @@ button:active {
         font-size: 1rem;
         line-height: 1.5;
         margin-bottom: 18px;
-        min-height: 80px;
     }
 
     .personaje {
@@ -319,4 +304,5 @@ button:active {
     .esquina-izq { left: 10px; }
     .esquina-der { right: 10px; }
 }
+
 
