@@ -155,7 +155,7 @@ Tu nombre siempre me recordará a la persona que fuiste, la que eres y la que ll
         crearEfectoAmbiental(datos.efecto);
 
         if (indice === escenas.length - 1) {
-            firmaCarta.textContent = "Con cariño, siempre.";
+            firmaCarta.textContent = "Con cariño, siempre Cristales.";
             firmaCarta.classList.remove('oculto');
             btnSiguiente.textContent = "Volver a leer 🔄";
         } else {
